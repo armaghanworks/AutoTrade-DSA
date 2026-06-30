@@ -174,7 +174,7 @@ const demoAds = [
     }
 ];
 
-//LOCATION AUTOCOMPLETE (OpenStreetMap Nominatim)
+//Auto Location (OpenStreetMap Nominatim)
 function debounce(func, wait) {
     let timeout;
     return function executedFunction(...args) {
@@ -186,7 +186,6 @@ function debounce(func, wait) {
         timeout = setTimeout(later, wait);
     };
 }
-
 async function searchLocations(query) {
     if (!query.trim()) return [];
     try {
@@ -205,7 +204,6 @@ async function searchLocations(query) {
         return [];
     }
 }
-
 function showSuggestions(suggestions) {
     const container = document.getElementById('locationSuggestions');
     if (!container) return;
@@ -225,7 +223,6 @@ function showSuggestions(suggestions) {
     });
     container.style.display = 'block';
 }
-
 function initLocationAutocomplete() {
     const input = document.getElementById('adLocation');
     if (!input) return;
